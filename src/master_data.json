@@ -1,0 +1,18 @@
+{
+  "name": "Aditya Pujari",
+  "email": "adity.pujari@st.ovgu.de",
+  "linkedin": "https://www.linkedin.com/in/ad11ya-pu1ar1/",
+  "github": "https://github.com/adityapujari98-sketch",
+  "portfolio": "https://adityapujari98-sketch.github.io/Portfolio/",
+  "photo": "/profile-photo.jpeg",
+  "projects": {
+    "LeFi": "https://lefi.vercel.app/#portfolio",
+    "Global Tech Layoffs Data Cleaning": "https://github.com/adityapujari98-sketch/MY-Projects/blob/main/project%20data%20cleaning.sql",
+    "Global Tech Layoffs EDA": "https://github.com/adityapujari98-sketch/MY-Projects/blob/main/EXPLORATORY%20DATA%20ANALYSIS.sql",
+    "Solar ROI Dashboard": "https://chic-squirrel-4f26a8.netlify.app/",
+    "N8N Assistant": "https://github.com/adityapujari98-sketch/N8N--Projects-",
+    "Amazon Price Tracker": "https://github.com/adityapujari98-sketch/MY-Projects/blob/main/Amazon%20web%20scraper.ipynb",
+    "Time Series Solana": "https://github.com/adityapujari98-sketch/Portfolio-Projects/blob/main/sol_time_series_analysis.ipynb",
+    "Data Visualization": "https://github.com/adityapujari98-sketch/Tableau-PowerBI-Projects"
+  }
+}
